@@ -1,9 +1,15 @@
-# DECKIVE Ver.0.26
+# DECKIVE Ver.1.0.0
+制作　きお
 
-ユニオンアリーナ非公式管理ツール。広告なし。
+ユニオンアリーナ非公式管理ツール。アカウント登録不要・広告なし。
 
-GitHub Pages: このフォルダ内のファイルをリポジトリ直下に配置し、Settings → Pages → Deploy from a branch → main / (root) を選択。
+- [アプリ](https://kyosan-bot.github.io/DECKIVE/)
+- [紹介](https://note.com/quick_hound1050/n/naa826ee96fcb)
+- [基本操作](https://note.com/quick_hound1050/n/n3b2847f8ebce)
+- [最新アップデート情報・ご意見箱](https://note.com/quick_hound1050/n/nd33bcc67036b)
 
-旧HTMLのバックアップJSONを設定から復元してください。個人バックアップはGitHubに置かないでください。
+登録データは端末内に保存されます。定期的にバックアップしてください。個人バックアップは公開リポジトリに置かないでください。
 
-更新時は sw.js の CACHE 名を新バージョンに変更してください。実機で保存・復元・オフライン・更新を確認してから一般公開してください。
+GitHub Pagesでは main ブランチのルートに配信ファイルを配置します。更新時は index.html の RELEASES と表示バージョン、sw.js の CACHE 名を更新し、実機で保存・復元・オフライン・更新を確認してください。
+
+非公式のファン制作ツールです。公式・権利者とは関係ありません。
